@@ -1,155 +1,155 @@
 {
-  "updated_at": "20261216",
+  "updated_at": "20261217",
   "stocks": [
     {
       "code": "3017",
       "name": "奇鋐",
       "market": "TWSE",
-      "latest_date": "20261216",
+      "latest_date": "20261217",
       "latest": {
-        "foreign": -71443,
-        "trust": 277804,
-        "dealer": 165243,
-        "total": 371604
+        "foreign": -591777,
+        "trust": 498571,
+        "dealer": -16610,
+        "total": -109816
       },
       "last_7_days": {
-        "foreign": 443843,
-        "trust": -678191,
-        "dealer": 283534,
-        "total": 49186
+        "foreign": 103279,
+        "trust": -302504,
+        "dealer": 199358,
+        "total": 133
       },
       "last_30_days": {
-        "foreign": -6679321,
-        "trust": 6810011,
-        "dealer": 438882,
-        "total": 569572
+        "foreign": -6198455,
+        "trust": 6819275,
+        "dealer": 355579,
+        "total": 976399
       },
-      "history_days": 70
+      "history_days": 71
     },
     {
       "code": "2360",
       "name": "致茂",
       "market": "TWSE",
-      "latest_date": "20261216",
+      "latest_date": "20261217",
       "latest": {
-        "foreign": -465965,
-        "trust": -46936,
-        "dealer": 291564,
-        "total": -221337
+        "foreign": -471918,
+        "trust": 83000,
+        "dealer": -284,
+        "total": -389202
       },
       "last_7_days": {
-        "foreign": 2085517,
-        "trust": -915932,
-        "dealer": 396471,
-        "total": 1566056
+        "foreign": 1233671,
+        "trust": -868918,
+        "dealer": 341210,
+        "total": 705963
       },
       "last_30_days": {
-        "foreign": 6706046,
-        "trust": -3682346,
-        "dealer": 1109836,
-        "total": 4133536
+        "foreign": 5833077,
+        "trust": -3482168,
+        "dealer": 854872,
+        "total": 3205781
       },
-      "history_days": 70
+      "history_days": 71
     },
     {
       "code": "3711",
       "name": "日月光投控",
       "market": "TWSE",
-      "latest_date": "20261216",
+      "latest_date": "20261217",
       "latest": {
-        "foreign": 1375070,
-        "trust": -2164337,
-        "dealer": 920217,
-        "total": 130950
+        "foreign": -12425,
+        "trust": 536299,
+        "dealer": 161328,
+        "total": 685202
       },
       "last_7_days": {
-        "foreign": -2876029,
-        "trust": -5713522,
-        "dealer": 2354312,
-        "total": -6235239
+        "foreign": 666819,
+        "trust": -6205020,
+        "dealer": 1946435,
+        "total": -3591766
       },
       "last_30_days": {
-        "foreign": -97755857,
-        "trust": 42632993,
-        "dealer": 6192788,
-        "total": -48930076
+        "foreign": -88803519,
+        "trust": 38960247,
+        "dealer": 5387979,
+        "total": -44455293
       },
-      "history_days": 70
+      "history_days": 71
     },
     {
       "code": "2049",
       "name": "上銀",
       "market": "TWSE",
-      "latest_date": "20261216",
+      "latest_date": "20261217",
       "latest": {
-        "foreign": 620138,
-        "trust": 47000,
-        "dealer": -78812,
-        "total": 588326
+        "foreign": 829049,
+        "trust": 65000,
+        "dealer": 193159,
+        "total": 1087208
       },
       "last_7_days": {
-        "foreign": -2991110,
-        "trust": 1347000,
-        "dealer": -453690,
-        "total": -2097800
+        "foreign": -1604748,
+        "trust": 912000,
+        "dealer": -356359,
+        "total": -1049107
       },
       "last_30_days": {
-        "foreign": -7049467,
-        "trust": 1423741,
-        "dealer": -45610,
-        "total": -5671336
+        "foreign": -6043634,
+        "trust": 1488741,
+        "dealer": 138596,
+        "total": -4416297
       },
-      "history_days": 70
+      "history_days": 71
     },
     {
       "code": "3715",
       "name": "定穎投控",
       "market": "TWSE",
-      "latest_date": "20261216",
+      "latest_date": "20261217",
       "latest": {
-        "foreign": 1035931,
+        "foreign": 263847,
         "trust": 0,
-        "dealer": 443074,
-        "total": 1479005
+        "dealer": -131945,
+        "total": 131902
       },
       "last_7_days": {
-        "foreign": -8760735,
+        "foreign": -3214884,
         "trust": 2000,
-        "dealer": 545519,
-        "total": -8213216
+        "dealer": 190685,
+        "total": -3022199
       },
       "last_30_days": {
-        "foreign": 12212876,
+        "foreign": 12423665,
         "trust": 6000,
-        "dealer": 937943,
-        "total": 13156819
+        "dealer": 736417,
+        "total": 13166082
       },
-      "history_days": 70
+      "history_days": 71
     },
     {
       "code": "6182",
       "name": "合晶",
       "market": "TPEX",
-      "latest_date": "20261216",
+      "latest_date": "20261217",
       "latest": {
-        "foreign": 1994243,
-        "trust": 1994243,
+        "foreign": 1320172,
+        "trust": 1320172,
         "dealer": 0,
-        "total": 2755709
+        "total": 1701219
       },
       "last_7_days": {
-        "foreign": 2298398,
-        "trust": 2298398,
+        "foreign": 2645839,
+        "trust": 2645839,
         "dealer": 5000,
-        "total": 4827038
+        "total": 5473905
       },
       "last_30_days": {
-        "foreign": 18178965,
-        "trust": 18178965,
-        "dealer": -1768000,
-        "total": 19922064
+        "foreign": 13777179,
+        "trust": 13777179,
+        "dealer": -1774000,
+        "total": 15973688
       },
-      "history_days": 70
+      "history_days": 71
     }
   ]
 }
